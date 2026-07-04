@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediaSift Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;
+         line-height:1.65; color:#1d1d1f; background:#f5f5f7; }
+  @media (prefers-color-scheme: dark) { body { color:#f5f5f7; background:#161617; } .card { background:#1d1d1f !important; } }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 80px; }
+  .lang-switch { text-align:right; margin-bottom:8px; }
+  .lang-switch button { background:none; border:1px solid #8884; border-radius:14px; padding:4px 14px;
+         font-size:14px; cursor:pointer; color:inherit; margin-left:8px; }
+  .lang-switch button.active { background:#0071e3; color:#fff; border-color:#0071e3; }
+  h1 { font-size:34px; margin:8px 0 4px; }
+  .tagline { opacity:.75; margin-bottom:28px; }
+  .card { background:#fff; border-radius:14px; padding:22px 26px; margin:18px 0; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  h2 { font-size:20px; margin:0 0 10px; }
+  h3 { font-size:16px; margin:18px 0 4px; }
+  p { margin:6px 0; }
+  a { color:#0071e3; text-decoration:none; }
+  .contact { font-size:17px; }
+  footer { opacity:.6; font-size:13px; margin-top:36px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="lang-switch">
+    <button id="btn-en" onclick="setLang('en')">English</button>
+    <button id="btn-zh" onclick="setLang('zh')">简体中文</button>
+  </div>
+
+  <!-- ============ English ============ -->
+  <div id="lang-en">
+    <h1>MediaSift Support</h1>
+    <p class="tagline">Culling, Log restoration &amp; select-export for creator camera footage — on your Mac.</p>
+
+    <div class="card contact">
+      <h2>Contact</h2>
+      <p>📧 <a href="mailto:fjwlink@gmail.com">fjwlink@gmail.com</a> — we usually reply within 1–2 business days.</p>
+      <p>🐛 Bug reports &amp; feature requests: <a href="https://github.com/linkgreat/mediasift-support/issues">GitHub Issues</a></p>
+    </div>
+
+    <div class="card">
+      <h2>FAQ</h2>
+      <h3>Is my footage uploaded anywhere?</h3>
+      <p>No. MediaSift is 100% on-device: no account, no upload, no tracking. Your files never leave your Mac.</p>
+      <h3>What's free and what's paid?</h3>
+      <p>Browsing, quality scoring, filtering, playback, and real-time Log preview are free for your whole library. A one-time purchase (no subscription) unlocks sub-clip export, baked-LUT exports, Smart Pick auto-culling, and marker-list export.</p>
+      <h3>Which cameras are supported?</h3>
+      <p>Any camera's videos and photos can be browsed and scored. Built-in D-Log / D-Log M → Rec.709 restoration presets are compatible with DJI drones; you can also import any standard .cube LUT for other cameras (e.g. Insta360).</p>
+      <h3>My clips show a "LOG" badge but still look gray — why?</h3>
+      <p>Turn on <b>LOG Color Preview</b> in the toolbar. Each Log clip is then restored with the LUT matching its camera. In the player, use the <b>LOG Restore</b> toggle.</p>
+      <h3>Are deleted clips gone forever?</h3>
+      <p>No. MediaSift always moves files to the macOS Trash — you can restore them anytime.</p>
+      <h3>How do I re-index a folder?</h3>
+      <p>Click the ↻ button in the toolbar (incremental — only new or changed files are processed). The cache lives in a <code>.mediasift</code> folder inside your footage folder and can be safely deleted to rebuild.</p>
+    </div>
+
+    <div class="card">
+      <h2>Privacy</h2>
+      <p>MediaSift does not collect any data. Read the full <a href="https://github.com/linkgreat/mediasift-support/blob/main/PRIVACY.md">Privacy Policy</a>.</p>
+    </div>
+  </div>
+
+  <!-- ============ 简体中文 ============ -->
+  <div id="lang-zh" style="display:none">
+    <h1>MediaSift 支持</h1>
+    <p class="tagline">创作者相机素材的筛选、LOG 还原与选段导出——都在你的 Mac 上。</p>
+
+    <div class="card contact">
+      <h2>联系我们</h2>
+      <p>📧 <a href="mailto:fjwlink@gmail.com">fjwlink@gmail.com</a>——一般 1–2 个工作日内回复。</p>
+      <p>🐛 问题反馈与功能建议：<a href="https://github.com/linkgreat/mediasift-support/issues">GitHub Issues</a></p>
+    </div>
+
+    <div class="card">
+      <h2>常见问题</h2>
+      <h3>我的素材会被上传吗？</h3>
+      <p>不会。MediaSift 100% 本地运行：无账号、不上传、不追踪，素材永远不会离开你的 Mac。</p>
+      <h3>哪些免费、哪些付费？</h3>
+      <p>浏览整库、质量评分、筛选、播放和 LOG 实时预览全部免费。一次性买断（无订阅）解锁：子片段导出、LUT 烤入成片、智能挑选、标记清单导出。</p>
+      <h3>支持哪些设备？</h3>
+      <p>任何相机的视频/照片都可以浏览与评分。内置 D-Log / D-Log M → Rec.709 还原预设兼容 DJI 无人机；其它设备（如影石）可导入任意标准 .cube LUT。</p>
+      <h3>片子标了 LOG 角标但画面还是灰的？</h3>
+      <p>打开工具栏的「LOG 色彩预览」，每条 Log 片会按其拍摄设备自动套对应 LUT 还原；播放器里用「LOG 还原」开关。</p>
+      <h3>删除的素材还能找回吗？</h3>
+      <p>能。MediaSift 一律移入 macOS 系统废纸篓，随时可以还原。</p>
+      <h3>怎么重新索引文件夹？</h3>
+      <p>点工具栏的 ↻ 按钮（增量索引，只处理新增/变化的文件）。缓存存放在素材文件夹内的 <code>.mediasift</code> 目录，删除后可随时重建。</p>
+    </div>
+
+    <div class="card">
+      <h2>隐私</h2>
+      <p>MediaSift 不收集任何数据。查看完整<a href="https://github.com/linkgreat/mediasift-support/blob/main/PRIVACY.md">隐私政策</a>。</p>
+    </div>
+  </div>
+
+  <footer>© 2026 Jianwei Fang · MediaSift</footer>
+</div>
+
+<script>
+function setLang(l) {
+  document.getElementById('lang-en').style.display = l === 'en' ? '' : 'none';
+  document.getElementById('lang-zh').style.display = l === 'zh' ? '' : 'none';
+  document.getElementById('btn-en').className = l === 'en' ? 'active' : '';
+  document.getElementById('btn-zh').className = l === 'zh' ? 'active' : '';
+  document.documentElement.lang = l === 'zh' ? 'zh-CN' : 'en';
+  try { localStorage.setItem('mediasift-lang', l); } catch (e) {}
+}
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('mediasift-lang'); } catch (e) {}
+  var lang = saved || ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
