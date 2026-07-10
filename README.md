@@ -33,7 +33,7 @@ Browsing, quality scoring, filtering, playback, and real-time D-Log preview are 
 Any camera's videos and photos can be browsed and scored. Built-in D-Log / D-Log M → Rec.709 restoration presets are compatible with DJI drones; you can also import any standard .cube LUT for other cameras (e.g. Insta360).
 
 ### My clips show a "LOG" badge but still look gray — why?
-Turn on **Restore thumbnails** in the toolbar. Each Log clip is then restored with the LUT matching its camera. In the player, use the **D-Log Restore** toggle.
+Turn on **LOG Color Preview** in the toolbar. Each Log clip is then restored with the LUT matching its camera. In the player, use the **LOG Restore** toggle.
 
 ### Are deleted clips gone forever?
 No. MediaSift always moves files to the macOS Trash — you can restore them anytime.
