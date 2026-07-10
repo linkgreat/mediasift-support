@@ -15,6 +15,12 @@ Bug reports and feature requests are also welcome via [Issues](../../issues).
 
 ---
 
+## What's New
+
+See the [changelog](CHANGELOG.md) for what's new in the latest version.
+
+---
+
 ## FAQ
 
 ### Is my footage uploaded anywhere?
