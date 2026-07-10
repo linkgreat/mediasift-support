@@ -10,6 +10,7 @@ English | [简体中文](CHANGELOG.zh-CN.md)
 - **Keyboard navigation** — move through the grid with ↑↓←→ (rows are crossed geometrically, so mixed portrait/landscape cards behave correctly).
 - **Folder tabs** — recently opened folders appear as browser-style tabs: click to switch, hover for the full path, ✕ to close, right-click for more actions.
 - Faster preview loading, especially for footage on external drives or NAS.
+- **No more flashing when switching photos** — the cached thumbnail appears instantly and is seamlessly replaced by the full-resolution image; toggling LOG restore keeps your zoom and pan.
 
 ### Log restoration
 - Full LUT visibility: the player shows the active LUT's name, the LOG badge tooltip shows the auto-match result, and the LUT manager marks which LUT is in use for each camera.
