@@ -2,9 +2,7 @@
 
 English | [简体中文](CHANGELOG.zh-CN.md)
 
-## Version 1.0.0 — July 2026
-
-The first release of MediaSift. Highlights of the latest build:
+## Version 1.0.1 — July 2026
 
 ### Browse & preview
 - **Docked preview pane** — single-click any card to preview it right inside the main window (drag the splitter to resize); double-click opens a separate window. Switch between the two modes with one click; your preference is remembered.
@@ -14,11 +12,14 @@ The first release of MediaSift. Highlights of the latest build:
 - Faster preview loading, especially for footage on external drives or NAS.
 
 ### Log restoration
-- Per-camera automatic LUT matching with built-in **Neutral Restore** presets (DJI D-Log / D-Log M → Rec.709), plus import of any standard `.cube` LUT.
-- Full visibility: the player shows the active LUT's name, the LOG badge tooltip shows the auto-match result, and the LUT manager marks which LUT is in use for each camera.
+- Full LUT visibility: the player shows the active LUT's name, the LOG badge tooltip shows the auto-match result, and the LUT manager marks which LUT is in use for each camera.
 
-### Core features
+## Version 1.0.0 — July 2026
+
+The first release of MediaSift:
+
 - Library browsing with quality scoring (0–100 + 1–5 stars), filtering, sorting and search.
+- Per-camera automatic LUT matching with built-in **Neutral Restore** presets (DJI D-Log / D-Log M → Rec.709), plus import of any standard `.cube` LUT.
 - Pro timeline with in/out select ranges, Smart Pick auto-culling.
 - Export sub-clips (with or without baked LUT) and FCPXML / EDL / CSV marker lists.
 - Incremental `.mediasift` cache stored inside your footage folder — reopening is instant.
